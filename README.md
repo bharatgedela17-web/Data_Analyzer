@@ -29,10 +29,7 @@ Data-Analyzer/
 │── app.py
 │── requirements.txt
 │── README.md
-│── sample_data.csv
-└── images/
-    ├── home.png
-    └── heatmap.png
+└── sample_data.csv
 ```
 
 ## ⚙️ Installation
