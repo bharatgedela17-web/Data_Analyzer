@@ -29,7 +29,7 @@ Data-Analyzer/
 │── app.py
 │── requirements.txt
 │── README.md
-└── sample_data.csv
+└── sample_data_100_rows.csv
 ```
 
 ## ⚙️ Installation
